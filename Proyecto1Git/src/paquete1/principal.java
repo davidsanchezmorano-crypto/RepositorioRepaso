@@ -6,6 +6,7 @@ public class principal {
 		System.out.println("Estamos haciendo control de versiones con Git");
 		System.out.println("Segunda prueba con un mensaje nuevo");
 		System.out.println("Tercera prueba con un mensaje nuevo");
+		System.out.println("Cuarta prueba con un mensaje nuevo");
 		
 		
 
